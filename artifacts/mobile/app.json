@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "quel.ai",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "mobile",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#060B18"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "quel.ai uses the microphone for voice input to answer your questions.",
+        "NSCameraUsageDescription": "quel.ai uses the camera to capture text for translation.",
+        "NSPhotoLibraryUsageDescription": "quel.ai accesses your photos to translate text in images."
+      }
+    },
+    "android": {
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      "expo-av",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "quel.ai accesses your photos to translate text in images.",
+          "cameraPermission": "quel.ai uses the camera to capture text for translation."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
